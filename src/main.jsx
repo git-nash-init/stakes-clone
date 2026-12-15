@@ -7,6 +7,9 @@ import { ThemeProvider, useThemeSettings } from './context/ThemeContext'
 import { WalletProvider } from './context/WalletContext'
 import App from './App'
 import './styles/index.css'
+import { startTimeMachineScroll } from './timeMachineScroll'
+
+startTimeMachineScroll()
 
 function ThemedApp() {
     const { antdTheme } = useThemeSettings()
